@@ -1,0 +1,109 @@
+{
+  "$schema": "https://schema.org/Dataset",
+  "name": "FxOpenHours — ICT killzone and session window reference",
+  "description": "Educational ICT killzone windows in America/New_York local time, with UTC equivalents for US standard time and US daylight time. These are popular trading conventions, not official exchange hours.",
+  "version": "2026.12",
+  "lastUpdated": "2026-12-22",
+  "license": "https://opensource.org/licenses/MIT",
+  "source": "https://fxopenhours.com/",
+  "disclaimer": "Killzones are educational conventions used in ICT / smart-money material. They are not exchange bells. Canonical times below stay on the New York wall clock, so UTC equivalents move when the US changes clocks. Always confirm the window you actually trade.",
+  "canonicalTimezone": "America/New_York",
+  "ictKillzones": [
+    {
+      "id": "asia",
+      "name": "Asian killzone",
+      "nyLocal": {
+        "start": "20:00",
+        "end": "00:00",
+        "crossesMidnight": true
+      },
+      "utcStandard": {
+        "start": "01:00",
+        "end": "05:00",
+        "note": "01:00–05:00 UTC the following calendar morning"
+      },
+      "utcDaylight": {
+        "start": "00:00",
+        "end": "04:00"
+      }
+    },
+    {
+      "id": "london_open",
+      "name": "London open killzone",
+      "nyLocal": {
+        "start": "02:00",
+        "end": "05:00"
+      },
+      "utcStandard": {
+        "start": "07:00",
+        "end": "10:00"
+      },
+      "utcDaylight": {
+        "start": "06:00",
+        "end": "09:00"
+      }
+    },
+    {
+      "id": "newyork_open",
+      "name": "New York open killzone",
+      "nyLocal": {
+        "start": "07:00",
+        "end": "10:00"
+      },
+      "utcStandard": {
+        "start": "12:00",
+        "end": "15:00"
+      },
+      "utcDaylight": {
+        "start": "11:00",
+        "end": "14:00"
+      },
+      "alternateNyAm": {
+        "start": "08:30",
+        "end": "11:00",
+        "note": "Some ICT notes use 08:30–11:00 New York for the AM session."
+      }
+    },
+    {
+      "id": "london_close",
+      "name": "London close killzone",
+      "nyLocal": {
+        "start": "10:00",
+        "end": "12:00"
+      },
+      "utcStandard": {
+        "start": "15:00",
+        "end": "17:00"
+      },
+      "utcDaylight": {
+        "start": "14:00",
+        "end": "16:00"
+      }
+    }
+  ],
+  "fxOpenHoursWindows": [
+    {
+      "id": "london_open_local",
+      "name": "London open window used on FxOpenHours",
+      "timezone": "Europe/London",
+      "local": {
+        "start": "08:00",
+        "end": "10:00"
+      }
+    },
+    {
+      "id": "ny_open_local",
+      "name": "New York open window used on FxOpenHours",
+      "timezone": "America/New_York",
+      "local": {
+        "start": "08:00",
+        "end": "11:00"
+      }
+    },
+    {
+      "id": "london_ny_overlap",
+      "name": "London–New York overlap",
+      "see": "sessions.json overlaps.london_newyork"
+    }
+  ]
+}
