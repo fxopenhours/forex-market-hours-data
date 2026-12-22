@@ -1,0 +1,158 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//FxOpenHours//Forex Sessions//EN
+
+CALSCALE:GREGORIAN
+
+METHOD:PUBLISH
+
+X-WR-CALNAME:FxOpenHours — Forex Session Hours (UTC)
+
+X-WR-CALDESC:Session clocks stay on local exchange time. UTC values below are the northern-winter / US-standard mapping. During DST\, London and New York UTC windows shift one hour earlier. Live clock: https://fxopenhours.com/
+
+X-WR-TIMEZONE:UTC
+
+BEGIN:VEVENT
+
+UID:sydney-session@fxopenhours.com
+
+DTSTAMP:20261222T000000Z
+
+DTSTART:20260105T210000Z
+
+DTEND:20260106T060000Z
+
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SU
+
+SUMMARY:Sydney forex session (AEST / UTC+10)
+
+DESCRIPTION:Sydney local 07:00–16:00. UTC 21:00–06:00 in AEST\; 20:00–05:00 in AEDT. https://fxopenhours.com/sydney-session-hours
+
+URL:https://fxopenhours.com/sydney-session-hours
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:tokyo-session@fxopenhours.com
+
+DTSTAMP:20261222T000000Z
+
+DTSTART:20260105T000000Z
+
+DTEND:20260105T090000Z
+
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR
+
+SUMMARY:Tokyo forex session (UTC)
+
+DESCRIPTION:Tokyo local 09:00–18:00 JST (no DST). https://fxopenhours.com/tokyo-session-hours
+
+URL:https://fxopenhours.com/tokyo-session-hours
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:london-session@fxopenhours.com
+
+DTSTAMP:20261222T000000Z
+
+DTSTART:20260105T080000Z
+
+DTEND:20260105T170000Z
+
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR
+
+SUMMARY:London forex session (GMT)
+
+DESCRIPTION:London local 08:00–17:00. UTC 08:00–17:00 in winter\; 07:00–16:00 during BST. https://fxopenhours.com/london-session-hours
+
+URL:https://fxopenhours.com/london-session-hours
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:newyork-session@fxopenhours.com
+
+DTSTAMP:20261222T000000Z
+
+DTSTART:20260105T130000Z
+
+DTEND:20260105T220000Z
+
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR
+
+SUMMARY:New York forex session (EST)
+
+DESCRIPTION:New York local 08:00–17:00 ET. UTC 13:00–22:00 in winter\; 12:00–21:00 during US daylight time. https://fxopenhours.com/new-york-session-hours
+
+URL:https://fxopenhours.com/new-york-session-hours
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:london-ny-overlap@fxopenhours.com
+
+DTSTAMP:20261222T000000Z
+
+DTSTART:20260105T130000Z
+
+DTEND:20260105T170000Z
+
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR
+
+SUMMARY:London–New York overlap
+
+DESCRIPTION:Peak liquidity window. 13:00–17:00 UTC winter\; 12:00–16:00 UTC when both centers observe daylight time. https://fxopenhours.com/forex-session-overlaps
+
+URL:https://fxopenhours.com/forex-session-overlaps
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:market-week-open@fxopenhours.com
+
+DTSTAMP:20261222T000000Z
+
+DTSTART:20260104T220000Z
+
+DTEND:20260104T221500Z
+
+RRULE:FREQ=WEEKLY;BYDAY=SU
+
+SUMMARY:Forex market week opens
+
+DESCRIPTION:Opens Sunday 17:00 America/New_York — 22:00 UTC in US standard time\, 21:00 UTC in US daylight time. https://fxopenhours.com/is-forex-open-today
+
+URL:https://fxopenhours.com/is-forex-open-today
+
+END:VEVENT
+
+BEGIN:VEVENT
+
+UID:market-week-close@fxopenhours.com
+
+DTSTAMP:20261222T000000Z
+
+DTSTART:20260109T220000Z
+
+DTEND:20260109T221500Z
+
+RRULE:FREQ=WEEKLY;BYDAY=FR
+
+SUMMARY:Forex market week closes
+
+DESCRIPTION:Closes Friday 17:00 America/New_York — 22:00 UTC in US standard time\, 21:00 UTC in US daylight time. https://fxopenhours.com/is-forex-open-today
+
+URL:https://fxopenhours.com/is-forex-open-today
+
+END:VEVENT
+
+END:VCALENDAR
+
