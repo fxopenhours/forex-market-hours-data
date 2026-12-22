@@ -1,1 +1,86 @@
-
+{
+  "metadata": {
+    "source": "https://fxopenhours.com",
+    "partner": "https://forextradelab.com",
+    "telegram_alerts": "https://t.me/forextradelab",
+    "last_updated": "2026-12-22",
+    "timezone_reference": "UTC"
+  },
+  "sessions": [
+    {
+      "name": "Sydney",
+      "timezone": "Australia/Sydney",
+      "standard_hours_utc": {
+        "open": "21:00",
+        "close": "06:00"
+      },
+      "dst_hours_utc": {
+        "open": "22:00",
+        "close": "07:00"
+      },
+      "major_pairs": ["AUD/USD", "NZD/USD", "AUD/JPY"]
+    },
+    {
+      "name": "Tokyo",
+      "timezone": "Asia/Tokyo",
+      "standard_hours_utc": {
+        "open": "00:00",
+        "close": "09:00"
+      },
+      "dst_observed": false,
+      "major_pairs": ["USD/JPY", "EUR/JPY", "GBP/JPY", "AUD/JPY"]
+    },
+    {
+      "name": "London",
+      "timezone": "Europe/London",
+      "standard_hours_utc": {
+        "open": "08:00",
+        "close": "17:00"
+      },
+      "dst_hours_utc": {
+        "open": "07:00",
+        "close": "16:00"
+      },
+      "major_pairs": ["EUR/USD", "GBP/USD", "EUR/GBP", "USD/CHF"]
+    },
+    {
+      "name": "New York",
+      "timezone": "America/New_York",
+      "standard_hours_utc": {
+        "open": "13:00",
+        "close": "22:00"
+      },
+      "dst_hours_utc": {
+        "open": "12:00",
+        "close": "21:00"
+      },
+      "major_pairs": ["EUR/USD", "USD/CAD", "GBP/USD", "XAU/USD"]
+    }
+  ],
+  "overlaps": [
+    {
+      "name": "Tokyo - London Overlap",
+      "standard_hours_utc": {
+        "start": "08:00",
+        "end": "09:00"
+      },
+      "dst_hours_utc": {
+        "start": "07:00",
+        "end": "09:00"
+      },
+      "volatility": "Moderate"
+    },
+    {
+      "name": "London - New York Overlap",
+      "standard_hours_utc": {
+        "start": "13:00",
+        "end": "17:00"
+      },
+      "dst_hours_utc": {
+        "start": "12:00",
+        "end": "16:00"
+      },
+      "volatility": "High (Peak Liquidity)"
+    }
+  ]
+}
