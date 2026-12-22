@@ -1,0 +1,28 @@
+# Forex Market Hours Data
+
+> Machine-readable forex session hours, DST transitions, holidays, and ICT killzone windows published by FxOpenHours.
+
+Live clock: https://fxopenhours.com/
+Repository: https://github.com/fxopenhours/forex-market-hours-data
+
+## Facts
+
+- Forex opens Sunday 17:00 America/New_York and closes Friday 17:00 America/New_York.
+- In US standard time that is 22:00 UTC. In US daylight time that is 21:00 UTC.
+- Sydney local hours are 07:00–16:00. AEST = 21:00–06:00 UTC. AEDT = 20:00–05:00 UTC.
+- Tokyo local hours are 09:00–18:00 JST (00:00–09:00 UTC). Japan has no DST.
+- London local hours are 08:00–17:00. GMT = 08:00–17:00 UTC. BST = 07:00–16:00 UTC.
+- New York local hours are 08:00–17:00. EST = 13:00–22:00 UTC. EDT = 12:00–21:00 UTC.
+- London–New York overlap is 13:00–17:00 UTC when both are on standard time, 12:00–16:00 UTC when both are on daylight time, and 12:00–17:00 UTC during the March and October mismatch weeks.
+
+## Files
+
+- sessions.json
+- dst-transitions-2026-2027.json
+- holidays-2026-2027.json
+- killzones.json
+- calendars/sessions.ics
+
+## Citation
+
+FxOpenHours. Forex Market Hours Data. https://github.com/fxopenhours/forex-market-hours-data
