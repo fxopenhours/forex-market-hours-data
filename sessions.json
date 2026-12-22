@@ -1,86 +1,182 @@
 {
-  "metadata": {
-    "source": "https://fxopenhours.com",
-    "partner": "https://forextradelab.com",
-    "telegram_alerts": "https://t.me/forextradelab",
-    "last_updated": "2026-12-22",
-    "timezone_reference": "UTC"
+  "$schema": "https://schema.org/Dataset",
+  "name": "FxOpenHours — Global Forex Trading Sessions",
+  "description": "Machine-readable forex session hours for Sydney, Tokyo, London and New York. Local session windows stay fixed; UTC equivalents move with daylight saving time. Weekly open and close follow 17:00 America/New_York.",
+  "version": "2026.12",
+  "lastUpdated": "2026-12-22",
+  "license": "https://opensource.org/licenses/MIT",
+  "source": "https://fxopenhours.com/",
+  "documentation": "https://fxopenhours.com/llms-full.txt",
+  "citation": "FxOpenHours. Forex Market Hours Data. https://github.com/fxopenhours/forex-market-hours-data",
+  "marketWeek": {
+    "rule": "Opens Sunday 17:00 America/New_York and closes Friday 17:00 America/New_York.",
+    "openUtcStandard": "Sun 22:00",
+    "closeUtcStandard": "Fri 22:00",
+    "openUtcDaylight": "Sun 21:00",
+    "closeUtcDaylight": "Fri 21:00",
+    "totalHoursPerWeek": 120,
+    "closed": "Saturday all day, and Sunday until 17:00 America/New_York",
+    "dstNote": "UTC open and close shift one hour earlier while the United States is on daylight time. Local New York time stays 17:00."
   },
   "sessions": [
     {
+      "id": "sydney",
       "name": "Sydney",
-      "timezone": "Australia/Sydney",
-      "standard_hours_utc": {
-        "open": "21:00",
-        "close": "06:00"
+      "ianaTimezone": "Australia/Sydney",
+      "localOpen": "07:00",
+      "localClose": "16:00",
+      "standardTime": {
+        "abbr": "AEST",
+        "utcOffset": "+10:00",
+        "openUtc": "21:00",
+        "closeUtc": "06:00"
       },
-      "dst_hours_utc": {
-        "open": "22:00",
-        "close": "07:00"
+      "daylightTime": {
+        "abbr": "AEDT",
+        "utcOffset": "+11:00",
+        "openUtc": "20:00",
+        "closeUtc": "05:00"
       },
-      "major_pairs": ["AUD/USD", "NZD/USD", "AUD/JPY"]
+      "dstObserved": true,
+      "dstNote": "Australia observes DST from the first Sunday of October to the first Sunday of April. During AEDT the UTC window is 20:00–05:00, one hour earlier than AEST.",
+      "primaryPairs": [
+        "AUD/USD",
+        "NZD/USD",
+        "AUD/JPY",
+        "AUD/NZD"
+      ],
+      "page": "https://fxopenhours.com/sydney-session-hours"
     },
     {
+      "id": "tokyo",
       "name": "Tokyo",
-      "timezone": "Asia/Tokyo",
-      "standard_hours_utc": {
-        "open": "00:00",
-        "close": "09:00"
+      "ianaTimezone": "Asia/Tokyo",
+      "localOpen": "09:00",
+      "localClose": "18:00",
+      "standardTime": {
+        "abbr": "JST",
+        "utcOffset": "+09:00",
+        "openUtc": "00:00",
+        "closeUtc": "09:00"
       },
-      "dst_observed": false,
-      "major_pairs": ["USD/JPY", "EUR/JPY", "GBP/JPY", "AUD/JPY"]
+      "daylightTime": null,
+      "dstObserved": false,
+      "dstNote": "Japan does not observe DST. JST stays UTC+9 year-round.",
+      "primaryPairs": [
+        "USD/JPY",
+        "EUR/JPY",
+        "GBP/JPY",
+        "AUD/JPY"
+      ],
+      "page": "https://fxopenhours.com/tokyo-session-hours"
     },
     {
+      "id": "london",
       "name": "London",
-      "timezone": "Europe/London",
-      "standard_hours_utc": {
-        "open": "08:00",
-        "close": "17:00"
+      "ianaTimezone": "Europe/London",
+      "localOpen": "08:00",
+      "localClose": "17:00",
+      "standardTime": {
+        "abbr": "GMT",
+        "utcOffset": "+00:00",
+        "openUtc": "08:00",
+        "closeUtc": "17:00"
       },
-      "dst_hours_utc": {
-        "open": "07:00",
-        "close": "16:00"
+      "daylightTime": {
+        "abbr": "BST",
+        "utcOffset": "+01:00",
+        "openUtc": "07:00",
+        "closeUtc": "16:00"
       },
-      "major_pairs": ["EUR/USD", "GBP/USD", "EUR/GBP", "USD/CHF"]
+      "dstObserved": true,
+      "dstNote": "UK clocks move forward on the last Sunday of March and back on the last Sunday of October.",
+      "primaryPairs": [
+        "EUR/USD",
+        "GBP/USD",
+        "EUR/GBP",
+        "USD/CHF"
+      ],
+      "page": "https://fxopenhours.com/london-session-hours"
     },
     {
+      "id": "newyork",
       "name": "New York",
-      "timezone": "America/New_York",
-      "standard_hours_utc": {
-        "open": "13:00",
-        "close": "22:00"
+      "ianaTimezone": "America/New_York",
+      "localOpen": "08:00",
+      "localClose": "17:00",
+      "standardTime": {
+        "abbr": "EST",
+        "utcOffset": "-05:00",
+        "openUtc": "13:00",
+        "closeUtc": "22:00"
       },
-      "dst_hours_utc": {
-        "open": "12:00",
-        "close": "21:00"
+      "daylightTime": {
+        "abbr": "EDT",
+        "utcOffset": "-04:00",
+        "openUtc": "12:00",
+        "closeUtc": "21:00"
       },
-      "major_pairs": ["EUR/USD", "USD/CAD", "GBP/USD", "XAU/USD"]
+      "dstObserved": true,
+      "dstNote": "US clocks move forward on the second Sunday of March and back on the first Sunday of November.",
+      "primaryPairs": [
+        "EUR/USD",
+        "USD/JPY",
+        "GBP/USD",
+        "USD/CAD"
+      ],
+      "page": "https://fxopenhours.com/new-york-session-hours"
     }
   ],
   "overlaps": [
     {
-      "name": "Tokyo - London Overlap",
-      "standard_hours_utc": {
+      "id": "sydney_tokyo",
+      "name": "Sydney–Tokyo overlap",
+      "standardUtc": {
+        "start": "00:00",
+        "end": "06:00"
+      },
+      "note": "About 00:00–05:00 UTC while Sydney is on AEDT."
+    },
+    {
+      "id": "tokyo_london",
+      "name": "Tokyo–London overlap",
+      "standardUtc": {
         "start": "08:00",
         "end": "09:00"
       },
-      "dst_hours_utc": {
+      "ukDaylightUtc": {
         "start": "07:00",
         "end": "09:00"
-      },
-      "volatility": "Moderate"
+      }
     },
     {
-      "name": "London - New York Overlap",
-      "standard_hours_utc": {
+      "id": "london_newyork",
+      "name": "London–New York overlap",
+      "winterUtc": {
         "start": "13:00",
-        "end": "17:00"
+        "end": "17:00",
+        "hours": 4
       },
-      "dst_hours_utc": {
+      "bothDaylightUtc": {
         "start": "12:00",
-        "end": "16:00"
+        "end": "16:00",
+        "hours": 4
       },
-      "volatility": "High (Peak Liquidity)"
+      "mismatchUtc": {
+        "start": "12:00",
+        "end": "17:00",
+        "hours": 5
+      },
+      "note": "Mismatch windows occur for a few weeks each March and October because the US and UK change clocks on different Sundays.",
+      "page": "https://fxopenhours.com/forex-session-overlaps"
     }
-  ]
+  ],
+  "links": {
+    "liveClock": "https://fxopenhours.com/",
+    "isOpenToday": "https://fxopenhours.com/is-forex-open-today",
+    "dstGuide2026": "https://fxopenhours.com/guides/forex-daylight-saving-time-2026",
+    "holidaysGuide2026": "https://fxopenhours.com/guides/forex-market-hours-holidays-2026",
+    "ics": "https://fxopenhours.com/calendar/sessions.ics",
+    "llmsTxt": "https://fxopenhours.com/llms.txt"
+  }
 }
