@@ -1,0 +1,331 @@
+{
+  "$schema": "https://schema.org/Dataset",
+  "name": "FxOpenHours — Forex DST transitions 2026–2027",
+  "description": "Clock-change dates for the US, UK, EU, Sydney and Auckland, plus the London–New York overlap in UTC for each regime.",
+  "version": "2026.12",
+  "lastUpdated": "2026-12-22",
+  "license": "https://opensource.org/licenses/MIT",
+  "source": "https://fxopenhours.com/guides/forex-daylight-saving-time-2026",
+  "years": [
+    {
+      "year": 2026,
+      "transitions": [
+        {
+          "region": "United States / most of Canada",
+          "iana": "America/New_York",
+          "clocksForward": {
+            "date": "2026-03-08",
+            "localTime": "02:00",
+            "from": "EST UTC-5",
+            "to": "EDT UTC-4"
+          },
+          "clocksBack": {
+            "date": "2026-11-01",
+            "localTime": "02:00",
+            "from": "EDT UTC-4",
+            "to": "EST UTC-5"
+          }
+        },
+        {
+          "region": "United Kingdom",
+          "iana": "Europe/London",
+          "clocksForward": {
+            "date": "2026-03-29",
+            "localTime": "01:00 GMT",
+            "from": "GMT UTC+0",
+            "to": "BST UTC+1"
+          },
+          "clocksBack": {
+            "date": "2026-10-25",
+            "localTime": "02:00 BST",
+            "from": "BST UTC+1",
+            "to": "GMT UTC+0"
+          }
+        },
+        {
+          "region": "European Union (Frankfurt, Paris, Madrid)",
+          "iana": "Europe/Berlin",
+          "clocksForward": {
+            "date": "2026-03-29",
+            "localTime": "02:00 CET",
+            "from": "CET UTC+1",
+            "to": "CEST UTC+2"
+          },
+          "clocksBack": {
+            "date": "2026-10-25",
+            "localTime": "03:00 CEST",
+            "from": "CEST UTC+2",
+            "to": "CET UTC+1"
+          }
+        },
+        {
+          "region": "Australia (Sydney, Melbourne)",
+          "iana": "Australia/Sydney",
+          "clocksBack": {
+            "date": "2026-04-05",
+            "localTime": "03:00 AEDT",
+            "from": "AEDT UTC+11",
+            "to": "AEST UTC+10"
+          },
+          "clocksForward": {
+            "date": "2026-10-04",
+            "localTime": "02:00 AEST",
+            "from": "AEST UTC+10",
+            "to": "AEDT UTC+11"
+          }
+        },
+        {
+          "region": "New Zealand",
+          "iana": "Pacific/Auckland",
+          "clocksBack": {
+            "date": "2026-04-05",
+            "localTime": "03:00 NZDT",
+            "from": "NZDT UTC+13",
+            "to": "NZST UTC+12"
+          },
+          "clocksForward": {
+            "date": "2026-09-27",
+            "localTime": "02:00 NZST",
+            "from": "NZST UTC+12",
+            "to": "NZDT UTC+13"
+          }
+        }
+      ],
+      "noDst": [
+        "Asia/Tokyo",
+        "Asia/Singapore",
+        "Asia/Dubai",
+        "Asia/Kolkata",
+        "Europe/Istanbul",
+        "America/Sao_Paulo"
+      ],
+      "londonNewYorkOverlapUtc": [
+        {
+          "from": "2026-01-01",
+          "to": "2026-03-07",
+          "london": "08:00-17:00",
+          "newYork": "13:00-22:00",
+          "overlap": "13:00-17:00",
+          "hours": 4,
+          "regime": "both_standard"
+        },
+        {
+          "from": "2026-03-08",
+          "to": "2026-03-28",
+          "london": "08:00-17:00",
+          "newYork": "12:00-21:00",
+          "overlap": "12:00-17:00",
+          "hours": 5,
+          "regime": "us_daylight_uk_standard"
+        },
+        {
+          "from": "2026-03-29",
+          "to": "2026-10-24",
+          "london": "07:00-16:00",
+          "newYork": "12:00-21:00",
+          "overlap": "12:00-16:00",
+          "hours": 4,
+          "regime": "both_daylight"
+        },
+        {
+          "from": "2026-10-25",
+          "to": "2026-10-31",
+          "london": "08:00-17:00",
+          "newYork": "12:00-21:00",
+          "overlap": "12:00-17:00",
+          "hours": 5,
+          "regime": "us_daylight_uk_standard"
+        },
+        {
+          "from": "2026-11-01",
+          "to": "2026-12-31",
+          "london": "08:00-17:00",
+          "newYork": "13:00-22:00",
+          "overlap": "13:00-17:00",
+          "hours": 4,
+          "regime": "both_standard"
+        }
+      ],
+      "marketWeekUtc": [
+        {
+          "from": "2026-01-01",
+          "to": "2026-03-07",
+          "open": "Sunday 22:00 UTC",
+          "close": "Friday 22:00 UTC"
+        },
+        {
+          "from": "2026-03-08",
+          "to": "2026-10-31",
+          "open": "Sunday 21:00 UTC",
+          "close": "Friday 21:00 UTC"
+        },
+        {
+          "from": "2026-11-01",
+          "to": "2026-12-31",
+          "open": "Sunday 22:00 UTC",
+          "close": "Friday 22:00 UTC"
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "transitions": [
+        {
+          "region": "United States / most of Canada",
+          "iana": "America/New_York",
+          "clocksForward": {
+            "date": "2027-03-14",
+            "localTime": "02:00",
+            "from": "EST UTC-5",
+            "to": "EDT UTC-4"
+          },
+          "clocksBack": {
+            "date": "2027-11-07",
+            "localTime": "02:00",
+            "from": "EDT UTC-4",
+            "to": "EST UTC-5"
+          }
+        },
+        {
+          "region": "United Kingdom",
+          "iana": "Europe/London",
+          "clocksForward": {
+            "date": "2027-03-28",
+            "localTime": "01:00 GMT",
+            "from": "GMT UTC+0",
+            "to": "BST UTC+1"
+          },
+          "clocksBack": {
+            "date": "2027-10-31",
+            "localTime": "02:00 BST",
+            "from": "BST UTC+1",
+            "to": "GMT UTC+0"
+          }
+        },
+        {
+          "region": "European Union (Frankfurt, Paris, Madrid)",
+          "iana": "Europe/Berlin",
+          "clocksForward": {
+            "date": "2027-03-28",
+            "localTime": "02:00 CET",
+            "from": "CET UTC+1",
+            "to": "CEST UTC+2"
+          },
+          "clocksBack": {
+            "date": "2027-10-31",
+            "localTime": "03:00 CEST",
+            "from": "CEST UTC+2",
+            "to": "CET UTC+1"
+          }
+        },
+        {
+          "region": "Australia (Sydney, Melbourne)",
+          "iana": "Australia/Sydney",
+          "clocksBack": {
+            "date": "2027-04-04",
+            "localTime": "03:00 AEDT",
+            "from": "AEDT UTC+11",
+            "to": "AEST UTC+10"
+          },
+          "clocksForward": {
+            "date": "2027-10-03",
+            "localTime": "02:00 AEST",
+            "from": "AEST UTC+10",
+            "to": "AEDT UTC+11"
+          }
+        },
+        {
+          "region": "New Zealand",
+          "iana": "Pacific/Auckland",
+          "clocksBack": {
+            "date": "2027-04-04",
+            "localTime": "03:00 NZDT",
+            "from": "NZDT UTC+13",
+            "to": "NZST UTC+12"
+          },
+          "clocksForward": {
+            "date": "2027-09-26",
+            "localTime": "02:00 NZST",
+            "from": "NZST UTC+12",
+            "to": "NZDT UTC+13"
+          }
+        }
+      ],
+      "noDst": [
+        "Asia/Tokyo",
+        "Asia/Singapore",
+        "Asia/Dubai",
+        "Asia/Kolkata",
+        "Europe/Istanbul",
+        "America/Sao_Paulo"
+      ],
+      "londonNewYorkOverlapUtc": [
+        {
+          "from": "2027-01-01",
+          "to": "2027-03-13",
+          "london": "08:00-17:00",
+          "newYork": "13:00-22:00",
+          "overlap": "13:00-17:00",
+          "hours": 4,
+          "regime": "both_standard"
+        },
+        {
+          "from": "2027-03-14",
+          "to": "2027-03-27",
+          "london": "08:00-17:00",
+          "newYork": "12:00-21:00",
+          "overlap": "12:00-17:00",
+          "hours": 5,
+          "regime": "us_daylight_uk_standard"
+        },
+        {
+          "from": "2027-03-28",
+          "to": "2027-10-30",
+          "london": "07:00-16:00",
+          "newYork": "12:00-21:00",
+          "overlap": "12:00-16:00",
+          "hours": 4,
+          "regime": "both_daylight"
+        },
+        {
+          "from": "2027-10-31",
+          "to": "2027-11-06",
+          "london": "08:00-17:00",
+          "newYork": "12:00-21:00",
+          "overlap": "12:00-17:00",
+          "hours": 5,
+          "regime": "us_daylight_uk_standard"
+        },
+        {
+          "from": "2027-11-07",
+          "to": "2027-12-31",
+          "london": "08:00-17:00",
+          "newYork": "13:00-22:00",
+          "overlap": "13:00-17:00",
+          "hours": 4,
+          "regime": "both_standard"
+        }
+      ],
+      "marketWeekUtc": [
+        {
+          "from": "2027-01-01",
+          "to": "2027-03-13",
+          "open": "Sunday 22:00 UTC",
+          "close": "Friday 22:00 UTC"
+        },
+        {
+          "from": "2027-03-14",
+          "to": "2027-11-06",
+          "open": "Sunday 21:00 UTC",
+          "close": "Friday 21:00 UTC"
+        },
+        {
+          "from": "2027-11-07",
+          "to": "2027-12-31",
+          "open": "Sunday 22:00 UTC",
+          "close": "Friday 22:00 UTC"
+        }
+      ]
+    }
+  ]
+}
