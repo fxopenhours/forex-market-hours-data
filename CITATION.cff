@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: Forex Market Hours Data
+message: If you use this dataset, please cite it as below.
+type: dataset
+authors:
+  - name: FxOpenHours
+    website: https://fxopenhours.com
+repository-code: https://github.com/fxopenhours/forex-market-hours-data
+url: https://fxopenhours.com
+license: MIT
+version: 2026.12
+date-released: 2026-12-22
+keywords:
+  - forex
+  - market hours
+  - trading sessions
+  - daylight saving time
+  - killzones
